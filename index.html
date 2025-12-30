@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>What-to-wear</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <style>
+        body {
+            text-align: center;
+            background-image: url('Background.jpg');
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: #333;
+        }
+
+        nav {
+            background-color: rgba(255, 255, 255, 0.9);
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        h1 {
+            margin-top: 20px;
+        }
+
+        .quote {
+            font-size: 22px;
+            font-weight: bold;
+            margin: 20px 10px 40px 10px;
+        }
+
+        .section-title {
+            margin-top: 40px;
+            font-size: 26px;
+            font-weight: bold;
+        }
+
+        .product-grid {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin: 20px 0 50px 0;
+        }
+
+        .product-card {
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 10px;
+            padding: 15px;
+            width: 200px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            box-sizing: border-box;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+
+        .product-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            transition: transform 0.3s ease;
+        }
+
+        .product-card img:hover {
+            transform: scale(1.05);
+        }
+
+        img[alt="Fashion banner"] {
+            width: 70%;
+            height: auto;
+            margin: 20px 0;
+        }
+
+        a.facebook-link {
+            display: inline-block;
+            margin: 20px 0;
+            text-decoration: none;
+            color: #4267B2;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        @media (max-width: 768px) {
+            .product-card {
+                width: 45%;
+            }
+
+            img[alt="Fashion banner"] {
+                width: 90%;
+            }
+
+            .quote {
+                font-size: 18px;
+            }
+
+            .section-title {
+                font-size: 22px;
+            }
+
+            nav {
+                gap: 20px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .product-card {
+                width: 90%;
+            }
+
+            nav {
+                flex-direction: column;
+                gap: 10px;
+                padding: 10px 0;
+            }
+
+            .quote {
+                font-size: 16px;
+            }
+
+            .section-title {
+                font-size: 20px;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="Login.html">Login</a>
+        <a href="Signup.html">Sign-up</a>
+        <a href="Shop.html">Shop Now</a>
+    </nav>
+
+    <h1>Welcome to What-to-wear?</h1>
+    <hr>
+
+    <p>
+        Fresh fits, everything trending, and most important, clothes that match your vibe.<br>
+        All the drip you need to level up your wardrobe :)
+    </p>
+
+    <hr>
+
+    <img src="Banner.jpg" alt="Fashion banner">
+
+    <div class="quote">
+        “What To Wear — serving looks 24/7.”
+    </div>
+
+    <h3>Check Our Categories</h3>
+
+    <div class="section-title">Hoodies & Jackets</div>
+    <div class="product-grid">
+        <div class="product-card">
+            <img src="Bluejacket.jpg" alt="Blue Jacket">
+            <h4>“Layer up but keep it cute.”</h4>
+        </div>
+
+        <div class="product-card">
+            <img src="Hoodie.jpg" alt="Hoodie">
+            <h4>“Stay warm, stay iconic.”</h4>
+        </div>
+    </div>
+
+    <div class="section-title">Iconic Sets</div>
+    <div class="product-grid">
+        <div class="product-card">
+            <img src="Greyish set.jpg" alt="Greyish Set">
+            <h4>“Fresh drops. Don’t walk run.”</h4>
+        </div>
+
+        <div class="product-card">
+            <img src="NavySet.jpg" alt="Navy Set">
+            <h4>“Find your vibe.”</h4>
+        </div>
+    </div>
+
+    <div class="section-title">New Arrivals</div>
+    <div class="product-grid">
+        <div class="product-card">
+            <img src="Essentialsweater.jpg" alt="Essential Sweater">
+            <h4>“New pieces, same slay.”</h4>
+        </div>
+
+        <div class="product-card">
+            <img src="Navyblue.jpg" alt="Navy Blue">
+            <h4>“Cute tops for every vibe.”</h4>
+        </div>
+    </div>
+
+    <a class="facebook-link" href="https://www.facebook.com/" target="_blank">Visit our Facebook Page</a>
+
+</body>
+</html>
